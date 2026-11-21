@@ -465,3 +465,41 @@ audio {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+.help-page {
+  max-width: 46rem;
+  padding-block: clamp(2.5rem, 6vw, 5rem);
+}
+
+.help-page h1 {
+  font: 700 clamp(1.9rem, 5vw, 3.5rem)/1.3 var(--serif);
+}
+
+.help-page section {
+  margin-top: 2rem;
+}
+
+.help-page h2 {
+  font: 700 1.45rem/1.4 var(--serif);
+}
+
+.help-page h3 {
+  margin-top: 1rem;
+  font-weight: 700;
+}
+
+.help-page p, .help-links {
+  margin-top: 0.6rem;
+  color: var(--muted);
+}
+
+.help-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.2rem;
+}
+
+.help-links a {
+  color: var(--pine-dark);
+  text-underline-offset: 0.2em;
+}
