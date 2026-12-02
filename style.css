@@ -158,6 +158,25 @@ nav a:hover { text-decoration: underline; }
   font-size: clamp(1rem, 1.4vw, 1.12rem);
 }
 
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.25rem;
+  margin-top: 1.5rem;
+}
+
+.sample-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--pine-dark);
+  font-weight: 700;
+  text-underline-offset: 0.2em;
+}
+
+.hero-actions .button { margin-top: 0; }
+
 .button {
   display: inline-flex;
   align-items: center;
