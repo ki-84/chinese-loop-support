@@ -1,0 +1,33 @@
+ja|全44章・399回・33言語
+en|44 chapters · 399 lessons · 33 languages
+ar|44 فصلًا · 399 درسًا · 33 لغة
+bn|৪৪টি অধ্যায় · ৩৯৯টি পাঠ · ৩৩টি ভাষা
+cs|44 kapitol · 399 lekcí · 33 jazyků
+da|44 kapitler · 399 lektioner · 33 sprog
+de|44 Kapitel · 399 Lektionen · 33 Sprachen
+el|44 κεφάλαια · 399 μαθήματα · 33 γλώσσες
+es|44 capítulos · 399 lecciones · 33 idiomas
+fa|۴۴ فصل · ۳۹۹ درس · ۳۳ زبان
+fi|44 lukua · 399 oppituntia · 33 kieltä
+fr|44 chapitres · 399 leçons · 33 langues
+he|44 פרקים · 399 שיעורים · 33 שפות
+hi|44 अध्याय · 399 पाठ · 33 भाषाएँ
+hu|44 fejezet · 399 lecke · 33 nyelv
+id|44 bab · 399 pelajaran · 33 bahasa
+it|44 capitoli · 399 lezioni · 33 lingue
+ko|44장 · 399개 레슨 · 33개 언어
+ms|44 bab · 399 pelajaran · 33 bahasa
+nl|44 hoofdstukken · 399 lessen · 33 talen
+pl|44 rozdziały · 399 lekcji · 33 języki
+pt-BR|44 capítulos · 399 lições · 33 idiomas
+ro|44 de capitole · 399 de lecții · 33 de limbi
+ru|44 главы · 399 уроков · 33 языка
+sv|44 kapitel · 399 lektioner · 33 språk
+th|44 บท · 399 บทเรียน · 33 ภาษา
+tl|44 na kabanata · 399 na aralin · 33 wika
+tr|44 bölüm · 399 ders · 33 dil
+uk|44 розділи · 399 уроків · 33 мови
+ur|44 ابواب · 399 اسباق · 33 زبانیں
+vi|44 chương · 399 bài học · 33 ngôn ngữ
+zh-Hans|44章 · 399课 · 33种语言
+zh-Hant|44章 · 399課 · 33種語言

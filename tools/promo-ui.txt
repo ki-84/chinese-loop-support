@@ -1,0 +1,33 @@
+ja|日本語|言語|体験レッスン|学び方|ロンロンの部屋|どんな意味でしょう？|さようなら|こんにちは|ありがとう|正解！|App Storeで入手|サポート|プライバシーポリシー
+en|English|Language|Try a lesson|How it works|Longlong’s room|What does it mean?|Goodbye|Hello|Thank you|That’s right!|Download on the App Store|Support|Privacy policy
+ar|العربية|اللغة|جرّب درسًا|طريقة التعلّم|غرفة لونغلونغ|ماذا تعني؟|إلى اللقاء|مرحبًا|شكرًا|إجابة صحيحة!|نزّل من App Store|الدعم|سياسة الخصوصية
+bn|বাংলা|ভাষা|একটি পাঠ চেষ্টা করুন|যেভাবে শিখবেন|লংলংয়ের ঘর|এর মানে কী?|বিদায়|হ্যালো|ধন্যবাদ|সঠিক!|App Store থেকে ডাউনলোড করুন|সহায়তা|গোপনীয়তা নীতি
+cs|Čeština|Jazyk|Vyzkoušet lekci|Jak se učíte|Longlongův pokoj|Co to znamená?|Na shledanou|Dobrý den|Děkuji|Správně!|Stáhnout z App Storu|Podpora|Zásady ochrany soukromí
+da|Dansk|Sprog|Prøv en lektion|Sådan lærer du|Longlongs værelse|Hvad betyder det?|Farvel|Hej|Tak|Rigtigt!|Hent i App Store|Support|Privatlivspolitik
+de|Deutsch|Sprache|Eine Lektion ausprobieren|So lernst du|Longlongs Zimmer|Was bedeutet das?|Auf Wiedersehen|Hallo|Danke|Richtig!|Im App Store laden|Support|Datenschutz
+el|Ελληνικά|Γλώσσα|Δοκίμασε ένα μάθημα|Πώς μαθαίνεις|Το δωμάτιο του Λονγκλόνγκ|Τι σημαίνει;|Αντίο|Γεια σου|Ευχαριστώ|Σωστά!|Λήψη από το App Store|Υποστήριξη|Πολιτική απορρήτου
+es|Español|Idioma|Prueba una lección|Cómo se aprende|La habitación de Longlong|¿Qué significa?|Adiós|Hola|Gracias|¡Correcto!|Descargar en el App Store|Soporte|Política de privacidad
+fa|فارسی|زبان|یک درس را امتحان کن|روش یادگیری|اتاق لونگ‌لونگ|یعنی چه؟|خداحافظ|سلام|ممنون|درست است!|دانلود از App Store|پشتیبانی|سیاست حفظ حریم خصوصی
+fi|Suomi|Kieli|Kokeile oppituntia|Näin opit|Longlongin huone|Mitä se tarkoittaa?|Näkemiin|Hei|Kiitos|Oikein!|Lataa App Storesta|Tuki|Tietosuojakäytäntö
+fr|Français|Langue|Essayer une leçon|Comment apprendre|La chambre de Longlong|Qu’est-ce que ça veut dire ?|Au revoir|Bonjour|Merci|Exact !|Télécharger sur l’App Store|Assistance|Politique de confidentialité
+he|עברית|שפה|נסו שיעור|איך לומדים|החדר של לונגלונג|מה זה אומר?|להתראות|שלום|תודה|נכון!|הורדה מ־App Store|תמיכה|מדיניות פרטיות
+hi|हिन्दी|भाषा|एक पाठ आज़माएँ|सीखने का तरीका|लॉन्गलॉन्ग का कमरा|इसका क्या मतलब है?|अलविदा|नमस्ते|धन्यवाद|सही!|App Store से डाउनलोड करें|सहायता|गोपनीयता नीति
+hu|Magyar|Nyelv|Próbálj ki egy leckét|Így tanulsz|Longlong szobája|Mit jelent?|Viszlát|Szia|Köszönöm|Helyes!|Letöltés az App Store-ból|Támogatás|Adatvédelmi tájékoztató
+id|Bahasa Indonesia|Bahasa|Coba satu pelajaran|Cara belajar|Kamar Longlong|Apa artinya?|Sampai jumpa|Halo|Terima kasih|Benar!|Unduh di App Store|Dukungan|Kebijakan privasi
+it|Italiano|Lingua|Prova una lezione|Come si impara|La stanza di Longlong|Che cosa significa?|Arrivederci|Ciao|Grazie|Esatto!|Scarica sull’App Store|Assistenza|Informativa sulla privacy
+ko|한국어|언어|레슨 체험하기|학습 방법|롱롱의 방|무슨 뜻일까요?|안녕히 가세요|안녕하세요|감사합니다|정답이에요!|App Store에서 다운로드|지원|개인정보 처리방침
+ms|Bahasa Melayu|Bahasa|Cuba satu pelajaran|Cara belajar|Bilik Longlong|Apakah maksudnya?|Selamat tinggal|Helo|Terima kasih|Betul!|Muat turun di App Store|Sokongan|Dasar privasi
+nl|Nederlands|Taal|Probeer een les|Zo leer je|De kamer van Longlong|Wat betekent dit?|Tot ziens|Hallo|Bedankt|Juist!|Download in de App Store|Ondersteuning|Privacybeleid
+pl|Polski|Język|Wypróbuj lekcję|Jak się uczysz|Pokój Longlonga|Co to znaczy?|Do widzenia|Dzień dobry|Dziękuję|Dobrze!|Pobierz z App Store|Wsparcie|Polityka prywatności
+pt-BR|Português do Brasil|Idioma|Experimente uma lição|Como aprender|O quarto do Longlong|O que significa?|Até logo|Olá|Obrigado|Isso mesmo!|Baixar na App Store|Suporte|Política de privacidade
+ro|Română|Limbă|Încearcă o lecție|Cum înveți|Camera lui Longlong|Ce înseamnă?|La revedere|Bună|Mulțumesc|Corect!|Descarcă din App Store|Asistență|Politica de confidențialitate
+ru|Русский|Язык|Попробовать урок|Как учиться|Комната Лунлуна|Что это значит?|До свидания|Здравствуйте|Спасибо|Верно!|Скачать в App Store|Поддержка|Политика конфиденциальности
+sv|Svenska|Språk|Prova en lektion|Så lär du dig|Longlongs rum|Vad betyder det?|Hej då|Hej|Tack|Rätt!|Hämta i App Store|Support|Integritetspolicy
+th|ไทย|ภาษา|ลองเรียนหนึ่งบท|วิธีเรียน|ห้องของหลงหลง|แปลว่าอะไร?|ลาก่อน|สวัสดี|ขอบคุณ|ถูกต้อง!|ดาวน์โหลดบน App Store|ฝ่ายช่วยเหลือ|นโยบายความเป็นส่วนตัว
+tl|Filipino|Wika|Subukan ang isang aralin|Paano matuto|Kuwarto ni Longlong|Ano ang ibig sabihin nito?|Paalam|Kumusta|Salamat|Tama!|I-download sa App Store|Suporta|Patakaran sa privacy
+tr|Türkçe|Dil|Bir ders dene|Nasıl öğrenilir?|Longlong’un odası|Ne anlama geliyor?|Hoşça kal|Merhaba|Teşekkürler|Doğru!|App Store’dan indir|Destek|Gizlilik politikası
+uk|Українська|Мова|Спробувати урок|Як навчатися|Кімната Лунлуна|Що це означає?|До побачення|Вітаю|Дякую|Правильно!|Завантажити в App Store|Підтримка|Політика конфіденційності
+ur|اردو|زبان|ایک سبق آزمائیں|سیکھنے کا طریقہ|لونگ لونگ کا کمرہ|اس کا کیا مطلب ہے؟|خدا حافظ|سلام|شکریہ|درست!|App Store سے ڈاؤن لوڈ کریں|مدد|رازداری کی پالیسی
+vi|Tiếng Việt|Ngôn ngữ|Thử một bài học|Cách học|Phòng của Longlong|Câu này nghĩa là gì?|Tạm biệt|Xin chào|Cảm ơn|Chính xác!|Tải trên App Store|Hỗ trợ|Chính sách quyền riêng tư
+zh-Hans|简体中文|语言|体验一课|学习方式|龙龙的房间|这句话是什么意思？|再见|你好|谢谢|答对了！|在 App Store 下载|支持|隐私政策
+zh-Hant|繁體中文|語言|體驗一課|學習方式|龍龍的房間|這句話是什麼意思？|再見|你好|謝謝|答對了！|在 App Store 下載|支援|隱私權政策

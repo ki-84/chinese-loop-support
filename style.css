@@ -522,3 +522,50 @@ audio {
   color: var(--pine-dark);
   text-underline-offset: 0.2em;
 }
+
+.language-picker {
+  position: relative;
+  z-index: 2;
+  margin-inline-start: auto;
+}
+
+.language-picker summary {
+  min-height: 2.75rem;
+  align-content: center;
+  cursor: pointer;
+  color: var(--pine-dark);
+  font-weight: 700;
+}
+
+.language-picker summary bdi {
+  margin-inline-start: 0.4em;
+}
+
+.language-links {
+  position: absolute;
+  inset-block-start: 100%;
+  inset-inline-end: 0;
+  display: grid;
+  min-width: 12rem;
+  max-height: min(58vh, 24rem);
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  background: #fffdf7;
+  box-shadow: 0 5px 20px #173c2d22;
+}
+
+.language-links a {
+  padding: 0.65rem 0.9rem;
+  color: var(--pine-dark);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.language-links a:hover,
+.language-links a[aria-current] {
+  background: #e8f0e8;
+}
+
+.sample-feedback[data-result="incorrect"] { color: #87382e; }
